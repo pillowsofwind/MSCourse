@@ -1,0 +1,21 @@
+SE,query,description,rank,id,annotation1,annotation2,vsm_rank,vsm_score,bm25_rank,bm25_score
+Google,beijing distance to inner mongolia,I want to travel to inner mongolia in the near future for sight seeing. I want to know the distance in order to schedule my visit,1,11,2,2,11,78.1787307,2,100.238064
+Google,beijing distance to inner mongolia,I want to travel to inner mongolia in the near future for sight seeing. I want to know the distance in order to schedule my visit,2,12,1,2,4,105.329332,8,97.1230544
+Google,beijing distance to inner mongolia,I want to travel to inner mongolia in the near future for sight seeing. I want to know the distance in order to schedule my visit,3,13,3,3,1,134.271301,1,108.430484
+Google,beijing distance to inner mongolia,I want to travel to inner mongolia in the near future for sight seeing. I want to know the distance in order to schedule my visit,4,14,-1,1,7,93.1402976,17,74.0229038
+Google,beijing distance to inner mongolia,I want to travel to inner mongolia in the near future for sight seeing. I want to know the distance in order to schedule my visit,5,15,1,-1,10,79.3816259,15,80.3786366
+Google,beijing distance to inner mongolia,I want to travel to inner mongolia in the near future for sight seeing. I want to know the distance in order to schedule my visit,6,-1,1,-1,,,,
+Google,beijing distance to inner mongolia,I want to travel to inner mongolia in the near future for sight seeing. I want to know the distance in order to schedule my visit,7,17,-2,1,8,89.0617312,6,97.64753
+Google,beijing distance to inner mongolia,I want to travel to inner mongolia in the near future for sight seeing. I want to know the distance in order to schedule my visit,8,18,-2,-2,15,60.0271778,12,86.7908577
+Google,beijing distance to inner mongolia,I want to travel to inner mongolia in the near future for sight seeing. I want to know the distance in order to schedule my visit,9,-1,1,1,,,,
+Google,beijing distance to inner mongolia,I want to travel to inner mongolia in the near future for sight seeing. I want to know the distance in order to schedule my visit,10,20,-2,-2,14,66.7532707,16,76.0900252
+Bing,beijing distance to inner mongolia,I want to travel to inner mongolia in the near future for sight seeing. I want to know the distance in order to schedule my visit,1,1,1,2,12,77.4687193,3,100.084853
+Bing,beijing distance to inner mongolia,I want to travel to inner mongolia in the near future for sight seeing. I want to know the distance in order to schedule my visit,2,2,1,2,13,75.1256187,4,99.8863746
+Bing,beijing distance to inner mongolia,I want to travel to inner mongolia in the near future for sight seeing. I want to know the distance in order to schedule my visit,3,3,3,3,3,107.295879,11,90.0488174
+Bing,beijing distance to inner mongolia,I want to travel to inner mongolia in the near future for sight seeing. I want to know the distance in order to schedule my visit,4,4,1,1,5,105.329332,9,97.1230544
+Bing,beijing distance to inner mongolia,I want to travel to inner mongolia in the near future for sight seeing. I want to know the distance in order to schedule my visit,5,5,3,3,2,107.295879,10,90.0488174
+Bing,beijing distance to inner mongolia,I want to travel to inner mongolia in the near future for sight seeing. I want to know the distance in order to schedule my visit,6,6,-1,-1,18,36.6190694,18,66.0156858
+Bing,beijing distance to inner mongolia,I want to travel to inner mongolia in the near future for sight seeing. I want to know the distance in order to schedule my visit,7,7,1,1,9,89.0617312,7,97.64753
+Bing,beijing distance to inner mongolia,I want to travel to inner mongolia in the near future for sight seeing. I want to know the distance in order to schedule my visit,8,8,1,1,17,40.3839263,13,82.4021337
+Bing,beijing distance to inner mongolia,I want to travel to inner mongolia in the near future for sight seeing. I want to know the distance in order to schedule my visit,9,9,1,2,6,100.743189,5,98.2458211
+Bing,beijing distance to inner mongolia,I want to travel to inner mongolia in the near future for sight seeing. I want to know the distance in order to schedule my visit,10,10,1,-1,16,45.897538,14,82.1496008

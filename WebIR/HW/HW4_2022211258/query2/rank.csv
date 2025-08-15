@@ -1,0 +1,21 @@
+SE,query,description,rank,id,annotation1,annotation2,vsm_rank,vsm_score,bm25_rank,bm25_score
+Baidu,Laos covid regulation,"Want to know if the country Laos has any current travel restrictions, related to COVID",1,1,2,2,11,51.8727203,15,24.0560207
+Baidu,Laos covid regulation,"Want to know if the country Laos has any current travel restrictions, related to COVID",2,2,2,2,4,53.6090027,11,24.8763042
+Baidu,Laos covid regulation,"Want to know if the country Laos has any current travel restrictions, related to COVID",3,3,1,-1,12,50.7281451,19,21.6493163
+Baidu,Laos covid regulation,"Want to know if the country Laos has any current travel restrictions, related to COVID",4,4,1,-1,7,52.7231075,17,23.8584153
+Baidu,Laos covid regulation,"Want to know if the country Laos has any current travel restrictions, related to COVID",5,5,1,-1,5,52.9625739,13,24.7145726
+Baidu,Laos covid regulation,"Want to know if the country Laos has any current travel restrictions, related to COVID",6,6,-1,-1,3,54.360825,16,23.916992
+Baidu,Laos covid regulation,"Want to know if the country Laos has any current travel restrictions, related to COVID",7,7,-1,-1,15,49.5144779,20,19.6762787
+Baidu,Laos covid regulation,"Want to know if the country Laos has any current travel restrictions, related to COVID",8,8,1,-1,2,56.6818024,10,25.3874394
+Baidu,Laos covid regulation,"Want to know if the country Laos has any current travel restrictions, related to COVID",9,9,-1,-1,8,52.5862369,18,22.5052515
+Baidu,Laos covid regulation,"Want to know if the country Laos has any current travel restrictions, related to COVID",10,10,1,-1,9,52.0110209,14,24.4731634
+Bing,Laos covid regulation,"Want to know if the country Laos has any current travel restrictions, related to COVID",1,11,3,3,17,48.1427298,9,35.1109507
+Bing,Laos covid regulation,"Want to know if the country Laos has any current travel restrictions, related to COVID",2,12,3,3,18,47.3030793,2,42.5155802
+Bing,Laos covid regulation,"Want to know if the country Laos has any current travel restrictions, related to COVID",3,13,3,3,16,48.2357644,8,35.4608505
+Bing,Laos covid regulation,"Want to know if the country Laos has any current travel restrictions, related to COVID",4,14,3,3,10,51.9489205,3,40.831912
+Bing,Laos covid regulation,"Want to know if the country Laos has any current travel restrictions, related to COVID",5,15,3,2,6,52.872794,7,36.8717979
+Bing,Laos covid regulation,"Want to know if the country Laos has any current travel restrictions, related to COVID",6,16,2,2,19,42.5971056,12,24.8399251
+Bing,Laos covid regulation,"Want to know if the country Laos has any current travel restrictions, related to COVID",7,17,3,3,13,50.3481611,6,38.6313964
+Bing,Laos covid regulation,"Want to know if the country Laos has any current travel restrictions, related to COVID",8,18,1,3,14,50.3481611,5,38.6313964
+Bing,Laos covid regulation,"Want to know if the country Laos has any current travel restrictions, related to COVID",9,19,2,-1,20,25.6418083,4,38.8913371
+Bing,Laos covid regulation,"Want to know if the country Laos has any current travel restrictions, related to COVID",10,20,1,-1,1,59.9564288,1,45.4561332
